@@ -1,0 +1,14 @@
+C:\Users\Василько\source\repos\AUTOSALON\AUTOSALON\bin\Debug\net10.0\AUTOSALON.exe
+C:\Users\Василько\source\repos\AUTOSALON\AUTOSALON\bin\Debug\net10.0\AUTOSALON.deps.json
+C:\Users\Василько\source\repos\AUTOSALON\AUTOSALON\bin\Debug\net10.0\AUTOSALON.runtimeconfig.json
+C:\Users\Василько\source\repos\AUTOSALON\AUTOSALON\bin\Debug\net10.0\AUTOSALON.dll
+C:\Users\Василько\source\repos\AUTOSALON\AUTOSALON\bin\Debug\net10.0\AUTOSALON.pdb
+C:\Users\Василько\source\repos\AUTOSALON\AUTOSALON\obj\Debug\net10.0\AUTOSALON.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Василько\source\repos\AUTOSALON\AUTOSALON\obj\Debug\net10.0\AUTOSALON.AssemblyInfoInputs.cache
+C:\Users\Василько\source\repos\AUTOSALON\AUTOSALON\obj\Debug\net10.0\AUTOSALON.AssemblyInfo.cs
+C:\Users\Василько\source\repos\AUTOSALON\AUTOSALON\obj\Debug\net10.0\AUTOSALON.csproj.CoreCompileInputs.cache
+C:\Users\Василько\source\repos\AUTOSALON\AUTOSALON\obj\Debug\net10.0\AUTOSALON.dll
+C:\Users\Василько\source\repos\AUTOSALON\AUTOSALON\obj\Debug\net10.0\refint\AUTOSALON.dll
+C:\Users\Василько\source\repos\AUTOSALON\AUTOSALON\obj\Debug\net10.0\AUTOSALON.pdb
+C:\Users\Василько\source\repos\AUTOSALON\AUTOSALON\obj\Debug\net10.0\AUTOSALON.genruntimeconfig.cache
+C:\Users\Василько\source\repos\AUTOSALON\AUTOSALON\obj\Debug\net10.0\ref\AUTOSALON.dll
